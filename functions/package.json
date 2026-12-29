@@ -28,7 +28,7 @@
 		"@tensorflow/tfjs-converter": "^3.21.0",
 		"@tensorflow/tfjs-core": "^3.21.0",
 		"@tensorflow/tfjs-node": "^3.21.1",
-		"axios": "^1.19.0",
+		"axios": "^1.22.0",
 		"busboy": "^1.6.0",
 		"cookie-parser": "^1.4.6",
 		"ejs": "^3.1.7",
@@ -38,7 +38,7 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"eslint": "^10.9.1",
+		"eslint": "^10.17.0",
 		"firebase-functions-test": "^3.0.0",
 		"globals": "^15.12.0"
 	},
